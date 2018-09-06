@@ -2,7 +2,7 @@ The app is pre-installed on the tablet and can be started as described above in 
 
 **Visualization**
 
-  ![](https://github.com/Mentalab-demo/UserGuide/blob/master/Figure/app_Visualisation.png | width=100)
+  ![](https://github.com/Mentalab-demo/UserGuide/blob/master/Figure/app_Visualisation.png&s=200)
 
 
   <img src="https://github.com/Mentalab-demo/UserGuide/blob/master/Figure/app_Visualisation.png" width="100" height="100">
