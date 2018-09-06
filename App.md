@@ -2,16 +2,16 @@ The app is pre-installed on the tablet and can be started as described above in 
 
 **Visualization**
 
-  ![](https://github.com/Mentalab-demo/UserGuide/blob/master/Figure/app_Visualisation.png)
+  ![](https://github.com/Mentalab-demo/UserGuide/blob/master/Figure/app_Visualisation.png | width=100)
 
 
 
 **Settings**
 
-  ![](https://github.com/Mentalab-demo/UserGuide/blob/master/Figure/Screenshot_20180831-163518.png)
+  ![](https://github.com/Mentalab-demo/UserGuide/blob/master/Figure/Screenshot_20180831-163518.png| width=100)
 
 
 
 **Recordings**
 
-  ![](https://github.com/Mentalab-demo/UserGuide/blob/master/Figure/Screenshot_20180831-163742.png)
+  ![](https://github.com/Mentalab-demo/UserGuide/blob/master/Figure/Screenshot_20180831-163742.png| width=100)
