@@ -8,10 +8,10 @@ The app is pre-installed on the tablet and can be started as described above in 
 
 **Settings**
 
-  ![](https://github.com/Mentalab-demo/UserGuide/blob/master/Figure/Screenshot_20180831-163518.png| width=100)
+  ![](https://github.com/Mentalab-demo/UserGuide/blob/master/Figure/Screenshot_20180831-163518.png | width=100)
 
 
 
 **Recordings**
 
-  ![](https://github.com/Mentalab-demo/UserGuide/blob/master/Figure/Screenshot_20180831-163742.png| width=100)
+  ![](https://github.com/Mentalab-demo/UserGuide/blob/master/Figure/Screenshot_20180831-163742.png | width=100)
