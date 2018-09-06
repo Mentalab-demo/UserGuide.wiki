@@ -9,9 +9,9 @@ The app is pre-installed on the tablet and can be started as described above in 
 
 **Settings**
 
-  <img src="https://github.com/Mentalab-demo/UserGuide/blob/master/Figure/Screenshot_20180831-163518.png" width="100" height="100">
+  <img src="https://github.com/Mentalab-demo/UserGuide/blob/master/Figure/Screenshot_20180831-163518.png" width="500">
 
 
 **Recordings**
 
-  <img src="https://github.com/Mentalab-demo/UserGuide/blob/master/Figure/Screenshot_20180831-163742.png" width="100" height="100">
+  <img src="https://github.com/Mentalab-demo/UserGuide/blob/master/Figure/Screenshot_20180831-163742.png" width="500">
