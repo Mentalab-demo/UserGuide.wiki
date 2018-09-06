@@ -5,6 +5,9 @@ The app is pre-installed on the tablet and can be started as described above in 
   ![](https://github.com/Mentalab-demo/UserGuide/blob/master/Figure/app_Visualisation.png | width=100)
 
 
+  <img src="https://github.com/Mentalab-demo/UserGuide/blob/master/Figure/app_Visualisation.png" width="100" height="100">
+
+
 
 **Settings**
 
