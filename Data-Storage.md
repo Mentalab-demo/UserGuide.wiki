@@ -14,3 +14,15 @@
 * File assigned number indicates the order in which the files were created. The bigger the number, the newest is the file. Except that the assigned number will start again at min value after it reaches the max value.
 * Session record file name: DATA<ddd>.BIN. Example: DATA011.BIN.
 * All recorded EEG, orientation, environment and timestamp (after a successful bluetooth connection) data for a session are saved in the same binary file continuously as described above.
+
+<br>
+
+**Note**
+* Explorer must allocate for a new session enough memory for 8 hours
+recording. Starting with the old file, explorer will delete old session files
+till it get enough free memory for the next session.
+* At the end of a session, user should actively close an recording session
+(Power-down Explorer), in order to truncate the session file to its really
+record size. Otherwise it will keep its 8 hours recording size in memory
+and thus may be deleted on the next session if there is not enough
+memory space.
