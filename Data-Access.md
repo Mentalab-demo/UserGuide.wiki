@@ -1,18 +1,20 @@
 The data can be accessed from the device as well as the tablet
-* Device storage: This data is stored in binary format
-  * Connect the device to the computer via a USB cable
-  * If you have windows laptop, kindly turn off the CD/DVD drive from Device Manager. Unfortunately, windows mistake the device to be CD/DVD.
-  * All of the files can be copied now.
-  * Analyzing the files in Matlab:
-    * Download this Matlab file: read_bin_data.m
-    * Open Matlab and go to the directory containing this file
-    * In the command window, type: read_bin_data('binary_file_name').
-    * The data will be converted and plotted
-  * Binary to .csv conversion:
-    * This Matlab code has been written to enable further research on the data using various softwares which accept .csv files.
-    * Download the file: convert2csv.m
-    * Open Matlab and go to the directory containing this file and run file
-    * A pop up box would appear to ask for the binary file. Select the binary file you wish to analyse.
-    * The data will be converted, plotted and saved.
-* Tablet storage: We aim to store this data in .mat and .csv format
+
+**Device storage:** This data is stored in binary format
+* Connect the device to the computer via a USB cable
+* If you have windows laptop, kindly turn off the CD/DVD drive from Device Manager. Unfortunately, windows mistake the device to be CD/DVD.
+* All of the files can be copied now.
+* Analyzing the files in Matlab:
+  * Download this Matlab file: [read_bin_data.m]()
+  * Open Matlab and go to the directory containing this file
+  * In the command window, type: read_bin_data('binary_file_name').
+  * The data will be converted and plotted
+* Binary to .csv conversion:
+  * This Matlab code has been written to enable further research on the data using various softwares which accept .csv files.
+  * Download the file: [convert2csv.m]()
+  * Open Matlab and go to the directory containing this file and run file
+  * A pop up box would appear to ask for the binary file. Select the binary file you wish to analyse.
+  * The data will be converted, plotted and saved.
+
+**Tablet storage:** We aim to store this data in .mat and .csv format
 
