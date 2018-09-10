@@ -16,7 +16,7 @@
     * Yellow: Battery half-full.
     * Red: Battery low.
   * If the LED shows red color permanently lit, the device is crashed and should be reset.
-    * Please try to connect and disconnect the USB. Then press reset.
+    * Please try to connect and disconnect the USB. Then press the reset button.
 
 
 **Turn the device off:**
