@@ -11,7 +11,7 @@
     * Blue 3 Hz: Bluetooth visible.
     * Blue 1 Hz: Bluetooth connected.
     * Green 3 Hz: "offline mode", i.e. Bluetooth is off. Please restart the device.  
-  * During power up (initial color for 3 sec) / when connected to USB:
+  * During power up (initial color for 3 sec) or when connected to USB:
     * Green: Battery full.
     * Yellow: Battery half-full.
     * Red: Battery low.
