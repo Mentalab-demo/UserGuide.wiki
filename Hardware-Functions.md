@@ -1,14 +1,14 @@
 Modes of operation: 
-* Online-mode: The sensor data can be visualized online on the app
-* Offline mode: The recorded data can be later employed for analysis
+* Online-mode: The sensor data can be visualized online on the app.
+* Offline mode: The recorded data can be later employed for analysis.
 
 
 Turning on the device:
 
-* Press the power button for three second. The user need to get familiarized with the following LED-color-codes while turning on the device:
-  * Possible power indicators: blue 1 Hz, blue 3 Hz, green 3 Hz
-    * Blue fast: Bluetooth visible
-    * Blue slow: Bluetooth connected
+* Press the power button for three seconds. The user needs to get familiarized with the following LED-color-codes while turning on the device:
+  * Possible power indicators: blue 1 Hz, blue 3 Hz, green 3 Hz.
+    * Blue fast: Bluetooth visible.
+    * Blue slow: Bluetooth connected.
     * Green: "offline mode", i.e. Bluetooth is off. Please restart the device.  
   * During power up (initial color for 3 sec) / when connected to USB:
     * Green: Battery full
@@ -19,7 +19,7 @@ Turning on the device:
 
 
 Turn the device off
-* Push the power button for 3 Seconds, until the LED blinks red
+* Push the power button for 3 Seconds, until the LED blinks red.
 
 
 Charging:
