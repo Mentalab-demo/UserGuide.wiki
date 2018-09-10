@@ -30,5 +30,7 @@
 **Reset:**
 * To reset the device, plug in the micro-USB. 
 
+```diff
 **Warning:**
-* The device must never be used, or connected physically to a user while it is charging or connected to power.
+- The device must never be used, or connected physically to a user while it is charging or connected to power.
+```
