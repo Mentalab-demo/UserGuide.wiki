@@ -31,4 +31,4 @@
 * To reset the device, plug in the micro-USB. 
 
 **Warning:**
-**THE DEVICE MUST NEVER BE USED, OR CONNECTED PHYSICALLY TO A USER WHILE IT IS CHARGING OR CONNECTED TO POWER**
+* The device must never be used, or connected physically to a user while it is charging or connected to power.
