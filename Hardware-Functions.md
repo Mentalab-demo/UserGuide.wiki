@@ -1,4 +1,4 @@
-**Modes of operation: **
+**Modes of operation:**
 * Online-mode: The sensor data can be visualized online on the app.
 * Offline mode: The recorded data can be later employed for analysis.
 
