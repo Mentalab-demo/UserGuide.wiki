@@ -9,6 +9,8 @@ The product includes:
 
 - 2-port USB charger with 2 USB cables
 
+
+
 **Setup**
 
 On arrival, the device and tablet should be fully charged and ready to use. Yet, to be completely sure, please charge device and tablet using the USB-cables before first use. The device LED will be green, when fully charged.
