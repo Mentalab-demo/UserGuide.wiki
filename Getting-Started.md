@@ -9,7 +9,7 @@ The product includes:
 
 - 2-port USB charger with 2 USB cables
 
-<br><br><br><br><br>
+<br>
 
 **Setup**
 
