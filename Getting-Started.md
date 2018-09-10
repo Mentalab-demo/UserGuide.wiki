@@ -1,4 +1,4 @@
-The product includes: 
+**The product includes: **
 - Mentalab Explore 4-channel or 8-Channel ExG device
 
 - Android tablet with pre-installed mobile app
