@@ -1,9 +1,9 @@
-Modes of operation: 
+**Modes of operation: **
 * Online-mode: The sensor data can be visualized online on the app.
 * Offline mode: The recorded data can be later employed for analysis.
 
 
-Turning on the device:
+**Turning on the device:**
 
 * Press the power button for three seconds. The user needs to get familiarized with the following LED-color-codes while turning on the device:
   * Possible power indicators: blue 1 Hz, blue 3 Hz, green 3 Hz.
@@ -18,16 +18,16 @@ Turning on the device:
     * USB connect / disconnect => reset
 
 
-Turn the device off
+**Turn the device off:**
 * Push the power button for 3 Seconds, until the LED blinks red.
 
 
-Charging:
+**Charging:**
 * Charge through micro-USB until LED becomes green. 
 
 
-Reset:
+**Reset:**
 * To reset the device, plug in the micro-USB. 
 
-Warning:
+**Warning:**
 **THE DEVICE MUST NEVER BE USED, OR CONNECTED PHYSICALLY TO A USER WHILE IT IS CHARGING OR CONNECTED TO POWER**
