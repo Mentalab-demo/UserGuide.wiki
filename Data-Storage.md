@@ -19,10 +19,10 @@
 
 **NOTE**
 > * Explore must allocate enough memory for 8 hours
-> recording for a new session. Starting with the old file, explorer will delete old session files
-> till it get enough free memory for the next session. So, please save your files first.
+> recording for a new session. Starting with the old file, explore will delete old session files
+> till it gets enough free memory for the next session. So, please save your files first.
 > * At the end of a session, user should actively close an recording session
-> (Power-down Explorer), in order to truncate the session file to its really
-> record size. Otherwise it will keep its 8 hours recording size in memory
-> and thus may be deleted on the next session if there is not enough
+> in order to truncate the session file to its really
+> record size. Otherwise it will keep its 8 hours recording size in memory.
+> This not only causes the risk of losing old files but also its own deletion on the next session if there is not enough
 > memory space.
