@@ -8,6 +8,7 @@
 * All recorded EEG, orientation and environment data files are aimed to be in Mat-file format. 
 
 <br>
+
 **Explorer Device**
 * File assigned number with 3 digits: “ddd”, min value: 0, max value: 511
 * File assigned number indicates the order in which the files were created. The bigger the number, the newest is the file. Except that the assigned number will start again at min value after it reaches the max value.
