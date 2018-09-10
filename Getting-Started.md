@@ -23,5 +23,5 @@
 **Start:**
 
 * Please start the android app and pair the device. On first pairing, the app will request to calibrate the movement sensor, which will require you to move the device around all 3 axes for about 30 seconds. This can also be ignored, and done at a later time.  
-* If the device has been paired to the tablet previously, the app will recognize the device, and you can directly connect in the connection menu, which can be opened in the top right corner of the App. When the device is turned on, it starts recording data on the internal memory. If connected to the tablet, the device also starts streaming the data, which is visualized in real time on the tablet. 
+* If the device has been paired to the tablet previously, the app will recognize the device, and you can directly connect in the connection menu, which can be opened in the top right corner of the app. When the device is turned on, it starts recording data on the internal memory. If connected to the tablet, the device also starts streaming the data, which is visualized in real time on the tablet. 
 
