@@ -1,4 +1,4 @@
-The Explore system is intended to provide easy, mobile and real-time access to ExG data, which includes EEG, EOG, ECG, and EMG. This guide contains the basic instruction manual and further information. Developers will find relevant information for further advanced procedures in the [developer guide](https://github.com/Mentalab-demo/DeveloperGuide). Please tell us about your experience and any problems you may encounter. 
+The Explore system is intended to provide easy, mobile and real-time access to ExG data, which includes EEG, EOG, ECG, and EMG. This guide contains the basic instruction manual and further information. Developers will find relevant information for further advanced procedures in the [developer guide](https://github.com/Mentalab-demo/DeveloperGuide/wiki). Please tell us about your experience and any problems you may encounter. 
 
 Contact Person: Pranshul Saini
 Email ID: pranshulsaini17@gmail.com
