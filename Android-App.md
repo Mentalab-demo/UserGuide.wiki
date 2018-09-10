@@ -1,4 +1,4 @@
-The app is pre-installed on the tablet and can be started as described above in getting started. When paired / connected to the device, Explore, via bluetooth, the live data is displayed on the main screen. 
+The app is pre-installed on the tablet and can be started as described above in 'Getting started'. When paired / connected to the device, Explore, via bluetooth, the live data is displayed on the main screen. 
 
 **Visualization**
 
