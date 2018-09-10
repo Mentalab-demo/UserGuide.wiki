@@ -12,7 +12,7 @@
 **Explore Device**
 * File assigned number with 3 digits: “ddd”, min value: 0, max value: 511.
 * File assigned number indicates the order in which the files were created. The bigger the number, the newest is the file. It is important to note that the assigned number will start again at min value after it reaches the max value.
-* Session record file name: \DATA<ddd>.BIN\. For example, DATA011.BIN.
+* Session record file name: DATA<ddd>.BIN. For example, DATA011.BIN.
 * All recorded EEG, orientation, environment and timestamp data for a session are saved in the same binary file continuously as described above.
 
 <br>
