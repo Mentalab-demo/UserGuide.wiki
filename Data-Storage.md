@@ -1,11 +1,14 @@
 **Android App**
 * Date created: yyyyMMdd_HHmmss_SSS
-* Session record folder name: \_SESSION_<yyyyMMdd_HHmmss_SSS>_\. Example: SESSION_20180727_104935_586
-• A session folder contains all recorded EEG, orientation and environment data
-files. In addition there is a manifest file containing all recoded files name.
-• EEG data file: EXPLORE_DAT_<yyyyMMdd_HHmmss_SSS>.mat
-• Orientation data file: EXPLORE_ORN_<yyyyMMdd_HHmmss_SSS>.mat
-• Environment data file:
-EXPLORE_ENV_<yyyyMMdd_HHmmss_SSS>.mat
-• All recorded EEG, orientation and environment data files are in Mat-file format
-Level 5.
+* Session record folder name: SESSION_<yyyyMMdd_HHmmss_SSS>. Example: SESSION_20180727_104935_586
+* A session folder contains all recorded EEG, orientation and environment data files. In addition there is a manifest file containing all recorded files names.
+  * EEG data file: EXPLORE_DAT_<yyyyMMdd_HHmmss_SSS>.mat
+  * Orientation data file: EXPLORE_ORN_<yyyyMMdd_HHmmss_SSS>.mat
+  * Environment data file: EXPLORE_ENV_<yyyyMMdd_HHmmss_SSS>.mat
+* All recorded EEG, orientation and environment data files are aimed to be in Mat-file format. 
+
+**Explorer Device**
+* File assigned number with 3 digits: “ddd”, min value: 0, max value: 511
+* File assigned number indicates the order in which the files were created. The bigger the number, the newest is the file. Except that the assigned number will start again at min value after it reaches the max value.
+* Session record file name: DATA<ddd>.BIN. Example: DATA011.BIN
+* All recorded EEG, orientation, environment and timestamp (after a successful bluetooth connection) data for a session are saved in the same binary file continuously as described above
