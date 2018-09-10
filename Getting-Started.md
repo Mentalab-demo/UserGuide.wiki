@@ -11,7 +11,7 @@ The product includes:
 
 On arrival, the device and tablet should be fully charged and ready to use. Yet, to be completely sure, please charge device and tablet using the USB-cables before first use. The device LED will be green, when fully charged.
 
-To set up, mount and connect the electrode cables with the user's head according to your desired setup and individual preference. Each channel (1-4, or 1-8) is recorded against the reference electrode ("R"). Suggested electrode placement locations can be found in XXX. 
+To set up, mount and connect the electrode cables with the user's head according to your desired setup and individual preference. Each channel (1-4, or 1-8) is recorded against the reference electrode ("R"). Suggested electrode placement locations depends on the research focus. 
 
 Pushing the power button boots up the sensor. Battery status is shows by the LED color for 1 second, after which the device becomes visible via Bluetooth, indicated by the LED blinking blue 1x/s. The bluetooth device name is „Explore“, along with Bluetooth-ID.
 
