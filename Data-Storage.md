@@ -10,7 +10,7 @@
 <br>
 
 **Explorer Device**
-* File assigned number with 3 digits: “ddd”, min value: 0, max value: 511
+* File assigned number with 3 digits: “ddd”, min value: 0, max value: 511.
 * File assigned number indicates the order in which the files were created. The bigger the number, the newest is the file. Except that the assigned number will start again at min value after it reaches the max value.
-* Session record file name: DATA<ddd>.BIN. Example: DATA011.BIN
-* All recorded EEG, orientation, environment and timestamp (after a successful bluetooth connection) data for a session are saved in the same binary file continuously as described above
+* Session record file name: DATA<ddd>.BIN. Example: DATA011.BIN.
+* All recorded EEG, orientation, environment and timestamp (after a successful bluetooth connection) data for a session are saved in the same binary file continuously as described above.
